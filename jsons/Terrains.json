@@ -11,7 +11,7 @@
 	Blue Star, White Star, Yellow Star, Red Star, Pulsar, Black Hole, Neutron Star, Brown Dwarf Star
 	
 	Wonders:
-	Artificial Star, Dyson Ruins, Spaceborn Carcass, Solar Tree, Hub Ruins, Shimmering Nebula, Junkyard Planet, Subspace Anomaly
+	Artificial Star, Dyson Ruins, Spaceborn Carcass, Solar Tree, Hub Ruins, Shimmering Nebula, Junkyard Planet, Subspace Anomaly, Fleshworld
 
 	Maybe turn Gravity Wells into interaction only things, except for black hole grav well?
 	*/
@@ -229,15 +229,16 @@
 			//"Vegetation",
 			"Provides a one-time Production bonus to the closest city when cut down",
 			"[+5] Strength for cities built on this terrain",
-			"Has an elevation of [2] for visibility calculations",
+			//"Has an elevation of [2] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
 			"Occurs in groups around high elevations",
 			//"Occurs in chains at high elevations",
-			"[+1] to Fertility for Map Generation",
-			"Always Fertility [1] for Map Generation",
+			"[+5] to Fertility for Map Generation",
+			//"Always Fertility [5] for Map Generation",
 			"[50]% Chance to be destroyed by nukes",
 			"A Region is formed with at least [40]% [Asteroid Field] tiles, with priority [5]",
 			"A Region is formed with at least [45]% [Asteroid Field] tiles and [Nebula] tiles, with priority [3]",
+			"A Region is formed with at least [35]% [Asteroid Field] tiles and [Barren Planet] tiles, with priority [2]",
 			"A Region can not contain more [Nebula] tiles than [Asteroid Field] tiles",
 			"Base Terrain on this tile is not counted for Region determination",
 			//"Starts in regions of this type receive an extra [Chitin]",
@@ -281,11 +282,11 @@
 			"Vegetation",
 			"Provides a one-time Production bonus to the closest city when cut down",
 			"[+5] Strength for cities built on this terrain",
-			"Has an elevation of [2] for visibility calculations",
+			//"Has an elevation of [2] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
 			"Occurs in groups around high elevations",
-			"[+1] to Fertility for Map Generation",
-			"Always Fertility [1] for Map Generation",
+			"[+5] to Fertility for Map Generation",
+			//"Always Fertility [5] for Map Generation",
 			"[50]% Chance to be destroyed by nukes",
 			"A Region is formed with at least [20]% [Nebula] tiles, with priority [3]",
 			"A Region is formed with at least [25]% [Nebula] tiles and [Asteroid Field] tiles, with priority [3]",
@@ -393,7 +394,7 @@
 	//Unhabitable
 	{
 		"name": "Gas Giant",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"production": 3,
 		//"food": 1,
 		"movementCost": 4,
@@ -401,19 +402,15 @@
 		"unbuildable": true,
 		"defenceBonus": 0.5,
 		"RGB": [255, 194, 120],
-		//"occursOn": ["Gravity Well"],
-		"occursOn": [
-			"Space",
-			//"Gravity Well",
-			//"Star Gravity Well"
-		],
+		
 		"uniques": [
-			"Rare feature",
+			//"Rare feature",
 			"Rough terrain",
 			"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Occurs in groups of [1] to [2] tiles",
-			"Vegetation",
+			//"Vegetation",
 			//"Provides a one-time Production bonus to the closest city when cut down",
+			"Has an elevation of [2] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
 			"[50]% Chance to be destroyed by nukes",
 			"[+1 Gold] <within [3] tiles of a [Star]>",
@@ -434,32 +431,28 @@
 	},
 	{
 		"name": "Barren Planet",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"production": 3,
 		"movementCost": 2,
 		"overrideStats": true,
 		"unbuildable": true,
 		"defenceBonus": 0.5,
 		"RGB": [158, 128, 77],
-		//"occursOn": ["Gravity Well"],
-		"occursOn": [
-			"Space",
-			//"Gravity Well",
-			//"Star Gravity Well"
-		],
+		
 		"uniques": [
 			"Planet",
 			"Hazardous planet",
-			"Rare feature",
+			//"Rare feature",
 			"Rough terrain",
-			"Vegetation",
+			//"Vegetation",
 			"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Occurs in groups of [1] to [3] tiles",
+			"Has an elevation of [1] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
 			"[50]% Chance to be destroyed by nukes",
 			"[+1 Gold] <within [3] tiles of a [Star]>",
 			"[+1 Gold] <within [2] tiles of a [Star]>",
-			"[+1] to Fertility for Map Generation",
+			"[+8] to Fertility for Map Generation",
 			"Considered [Production] when determining start locations",
 			//"Neighboring tiles except [Star] will convert to [Gravity Well]",
 			"Becomes [Black Hole Gravity Well] when adjacent to [Black Hole]",
@@ -473,33 +466,31 @@
 	},
 	{
 		"name": "Frozen Planet",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"production": 3,
 		"movementCost": 2,
 		"overrideStats": true,
 		"unbuildable": true,
 		"defenceBonus": 0.5,
 		"RGB": [93, 134, 148],
-		//"occursOn": ["Gravity Well"],
-		"occursOn": [
-			"Space",
-			//"Gravity Well"
-		],
+		
 		"uniques": [
 			"Planet",
 			"Hazardous planet",
 			"Cold planet",
-			"Rare feature",
+			//"Rare feature",
 			"Rough terrain",
-			"Vegetation",
+			//"Vegetation",
 			"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Occurs in groups of [1] to [2] tiles",
+			"Has an elevation of [1] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
 			"[50]% Chance to be destroyed by nukes",
 			"[+1 Gold] <within [3] tiles of a [Star]>",
 			"[+1 Gold] <within [2] tiles of a [Star]>",
-			"[+1] to Fertility for Map Generation",
+			"[+8] to Fertility for Map Generation",
 			"Considered [Production] when determining start locations",
+			"A Region is formed with at least [20]% [Frozen Planet] tiles and [Habitable Cold Planet] tiles, with priority [3]",
 			//"Neighboring tiles except [Star] will convert to [Gravity Well]",
 			"Becomes [Molten Planet] when adjacent to [Star]",
 			"Becomes [Black Hole Gravity Well] when adjacent to [Black Hole]",
@@ -513,34 +504,31 @@
 	},
 	{
 		"name": "Molten Planet",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"production": 3,
 		"movementCost": 2,
 		"overrideStats": true,
 		"unbuildable": true,
 		"defenceBonus": 0.5,
 		"RGB": [145, 101, 93],
-		//"occursOn": ["Gravity Well"],
-		"occursOn": [
-			"Space",
-			//"Gravity Well",
-			//"Star Gravity Well"
-		],
+		
 		"uniques": [
 			"Planet",
 			"Hazardous planet",
 			"Hot planet",
-			"Rare feature",
+			//"Rare feature",
 			"Rough terrain",
-			"Vegetation",
+			//"Vegetation",
 			"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Occurs in groups of [1] to [2] tiles",
+			"Has an elevation of [1] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
 			"[50]% Chance to be destroyed by nukes",
 			"[+1 Gold] <within [3] tiles of a [Star]>",
 			"[+1 Gold] <within [2] tiles of a [Star]>",
-			"[+1] to Fertility for Map Generation",
+			"[+8] to Fertility for Map Generation",
 			"Considered [Production] when determining start locations",
+			"A Region is formed with at least [20]% [Molten Planet] tiles and [Habitable Dry Planet] tiles, with priority [3]",
 			//"Neighboring tiles except [Star] will convert to [Gravity Well]",
 			"Becomes [Black Hole Gravity Well] when adjacent to [Black Hole]",
 			"Every [5] tiles with this terrain will receive a major deposit of a strategic resource."
@@ -553,32 +541,28 @@
 	},
 	{
 		"name": "Toxic Planet",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"production": 3,
 		"movementCost": 2,
 		"overrideStats": true,
 		"unbuildable": true,
 		"defenceBonus": 0.5,
 		"RGB": [130, 145, 93],
-		//"occursOn": ["Gravity Well"],
-		"occursOn": [
-			"Space",
-			//"Gravity Well",
-			//"Star Gravity Well"
-		],
+		
 		"uniques": [
 			"Planet",
 			"Hazardous planet",
-			"Rare feature",
+			//"Rare feature",
 			"Rough terrain",
-			"Vegetation",
+			//"Vegetation",
 			"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Occurs in groups of [1] to [2] tiles",
+			"Has an elevation of [1] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
 			"[50]% Chance to be destroyed by nukes",
 			"[+1 Gold] <within [3] tiles of a [Star]>",
 			"[+1 Gold] <within [2] tiles of a [Star]>",
-			"[+1] to Fertility for Map Generation",
+			"[+8] to Fertility for Map Generation",
 			"Considered [Production] when determining start locations",
 			//"Neighboring tiles except [Star] will convert to [Gravity Well]",
 			"Becomes [Black Hole Gravity Well] when adjacent to [Black Hole]",
@@ -592,29 +576,27 @@
 	},
 	{
 		"name": "Planetoid",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"production": 2,
 		"movementCost": 2,
 		"overrideStats": true,
 		"unbuildable": true,
 		"defenceBonus": 0.5,
 		"RGB": [158, 148, 131],
-		"occursOn": [
-			"Space",
-			//"Gravity Well"
-		],
+		
 		"uniques": [
 			"Planet",
-			"Rare feature",
+			//"Rare feature",
 			"Rough terrain",
-			"Vegetation",
+			//"Vegetation",
 			"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
-			"Occurs in groups of [1] to [2] tiles",
+			"Occurs in groups of [1] to [4] tiles",
+			"Has an elevation of [1] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
 			"[50]% Chance to be destroyed by nukes",
 			"[+1 Gold] <within [3] tiles of a [Star]>",
 			"[+1 Gold] <within [2] tiles of a [Star]>",
-			"[+1] to Fertility for Map Generation",
+			"[+8] to Fertility for Map Generation",
 			//"Considered [Desirable] when determining start locations",
 			"Considered [Production] when determining start locations",
 			"Becomes [Black Hole Gravity Well] when adjacent to [Black Hole]",
@@ -630,7 +612,7 @@
 	//Habitable
 	{
 		"name": "Habitable Wet Planet",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"production": 3,
 		"food": 5,
 		"science": 1,
@@ -639,24 +621,20 @@
 		"unbuildable": true,
 		"defenceBonus": 0.5,
 		"RGB": [61, 168, 54],
-		//"occursOn": ["Gravity Well"],
-		"occursOn": [
-			"Space",
-			//"Gravity Well",
-			//"Star Gravity Well"
-		],
+		
 		"uniques": [
 			"Planet",
 			"Habitable planet",
-			"Rare feature",
+			//"Rare feature",
 			"Rough terrain",
-			"Vegetation",
+			//"Vegetation",
 			"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Occurs in groups of [1] to [1] tiles",
+			"Has an elevation of [1] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
 			"[50]% Chance to be destroyed by nukes",
-			"Always Fertility [5] for Map Generation",
-			"[+5] to Fertility for Map Generation",
+			"Always Fertility [12] for Map Generation",
+			"[+12] to Fertility for Map Generation",
 			"[+3 Food] <within [3] tiles of a [Star]>",
 			"[+1 Gold] <within [3] tiles of a [Star]>",
 			"[+1 Gold] <within [2] tiles of a [Star]>",
@@ -675,7 +653,7 @@
 	},
 	{
 		"name": "Habitable Cold Planet",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"production": 3,
 		"food": 5,
 		"science": 1,
@@ -684,24 +662,20 @@
 		"unbuildable": true,
 		"defenceBonus": 0.5,
 		"RGB": [96, 196, 166],
-		//"occursOn": ["Gravity Well"],
-		"occursOn": [
-			"Space",
-			//"Gravity Well"
-		],
+		
 		"uniques": [
 			"Planet",
 			"Habitable planet",
 			"Cold planet",
-			"Rare feature",
+			//"Rare feature",
 			"Rough terrain",
-			"Vegetation",
+			//"Vegetation",
 			"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Occurs in groups of [1] to [1] tiles",
 			"Blocks line-of-sight from tiles at same elevation",
 			"[50]% Chance to be destroyed by nukes",
-			"Always Fertility [5] for Map Generation",
-			"[+5] to Fertility for Map Generation",
+			"Always Fertility [11] for Map Generation",
+			"[+11] to Fertility for Map Generation",
 			"[+3 Food] <within [3] tiles of a [Star]>",
 			"[+1 Gold] <within [3] tiles of a [Star]>",
 			"[+1 Gold] <within [2] tiles of a [Star]>",
@@ -721,7 +695,7 @@
 	},
 	{
 		"name": "Habitable Dry Planet",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"production": 3,
 		"food": 5,
 		"science": 1,
@@ -730,25 +704,20 @@
 		"unbuildable": true,
 		"defenceBonus": 0.5,
 		"RGB": [194, 174, 85],
-		//"occursOn": ["Gravity Well"],
-		"occursOn": [
-			"Space",
-			//"Gravity Well",
-			//"Star Gravity Well"
-		],
+		
 		"uniques": [
 			"Planet",
 			"Habitable planet",
 			"Hot planet",
-			"Rare feature",
+			//"Rare feature",
 			"Rough terrain",
-			"Vegetation",
+			//"Vegetation",
 			"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Occurs in groups of [1] to [1] tiles",
 			"Blocks line-of-sight from tiles at same elevation",
 			"[50]% Chance to be destroyed by nukes",
-			"Always Fertility [5] for Map Generation",
-			"[+5] to Fertility for Map Generation",
+			"Always Fertility [11] for Map Generation",
+			"[+11] to Fertility for Map Generation",
 			"[+3 Food] <within [3] tiles of a [Star]>",
 			"[+1 Gold] <within [3] tiles of a [Star]>",
 			"[+1 Gold] <within [2] tiles of a [Star]>",
@@ -769,23 +738,18 @@
 	//Stars
 	{
 		"name": "Protostar",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"gold": 1,
 		"production": 1,
 		"impassable": true,
 		"unbuildable": true,
 		"defenceBonus": 0.25,
 		"RGB": [222,222,252],
-		"occursOn": [
-			"Space",
-			//"Star Gravity Well",
-			//"Ocean",
-			"Coast"
-		],
+		
 		"uniques": [
 			"Star",
-			"Common Star",
-			"Rare feature",
+			"Common star",
+			//"Rare feature",
 			"Rough terrain",
 			"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Has an elevation of [4] for visibility calculations",
@@ -816,21 +780,17 @@
 	},
 	{
 		"name": "Blue Star",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"gold": 2,
 		"impassable": true,
 		"unbuildable": true,
 		"defenceBonus": 0.25,
 		"RGB": [222,222,252],
-		"occursOn": [
-			"Space",
-			//"Star Gravity Well",
-			"Coast"
-		],
+		
 		"uniques": [
 			"Star",
-			"Common Star",
-			"Rare feature",
+			"Common star",
+			//"Rare feature",
 			"Rough terrain",
 			"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Has an elevation of [4] for visibility calculations",
@@ -853,21 +813,17 @@
 	},
 	{
 		"name": "White Star",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"gold": 2,
 		"impassable": true,
 		"unbuildable": true,
 		"defenceBonus": 0.25,
 		"RGB": [222,222,222],
-		"occursOn": [
-			"Space",
-			//"Star Gravity Well",
-			"Coast"
-		],
+		
 		"uniques": [
 			"Star",
-			"Common Star",
-			"Rare feature",
+			"Common star",
+			//"Rare feature",
 			"Rough terrain",
 			"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Has an elevation of [4] for visibility calculations",
@@ -890,21 +846,17 @@
 	},
 	{
 		"name": "Yellow Star",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"gold": 2,
 		"impassable": true,
 		"unbuildable": true,
 		"defenceBonus": 0.25,
 		"RGB": [252,252,222],
-		"occursOn": [
-			"Space",
-			//"Star Gravity Well",
-			"Coast"
-		],
+		
 		"uniques": [
 			"Star",
-			"Common Star",
-			"Rare feature",
+			"Common star",
+			//"Rare feature",
 			"Rough terrain",
 			"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Has an elevation of [4] for visibility calculations",
@@ -927,21 +879,17 @@
 	},
 	{
 		"name": "Red Star",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"gold": 2,
 		"impassable": true,
 		"unbuildable": true,
 		"defenceBonus": 0.25,
 		"RGB": [252,222,222],
-		"occursOn": [
-			"Space",
-			//"Star Gravity Well",
-			"Coast"
-		],
+		
 		"uniques": [
 			"Star",
-			"Common Star",
-			"Rare feature",
+			"Common star",
+			//"Rare feature",
 			"Rough terrain",
 			"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Has an elevation of [4] for visibility calculations",
@@ -964,22 +912,18 @@
 	},
 	{
 		"name": "Pulsar",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"gold": 2,
 		"impassable": true,
 		"unbuildable": true,
 		"defenceBonus": -0.25,
 		"RGB": [232,222,232],
-		"occursOn": [
-			"Space",
-			//"Star Gravity Well",
-			"Coast"
-		],
+		
 		"uniques": [
 			"Star",
-			"Uncommon Star",
+			"Uncommon star",
 			"Rough terrain",
-			"Rare feature",
+			//"Rare feature",
 			//"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Has an elevation of [4] for visibility calculations",
 			"Occurs in groups of [1] to [1] tiles",
@@ -1000,22 +944,18 @@
 	},
 	{
 		"name": "Neutron Star",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"gold": 2,
 		"impassable": true,
 		"unbuildable": true,
 		"defenceBonus": 0.25,
 		"RGB": [222,222,232],
-		"occursOn": [
-			"Space",
-			//"Star Gravity Well",
-			"Coast"
-		],
+		
 		"uniques": [
 			"Star",
-			"Uncommon Star",
+			"Uncommon star",
 			"Rough terrain",
-			"Rare feature",
+			//"Rare feature",
 			//"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Has an elevation of [4] for visibility calculations",
 			"Occurs in groups of [1] to [1] tiles",
@@ -1036,7 +976,7 @@
 	},
 	{
 		"name": "Brown Dwarf Star",
-		"type": "TerrainFeature",
+		"type": "Land",
 		"gold": 2,
 		"impassable": true,
 		"unbuildable": true,
@@ -1049,7 +989,7 @@
 		],
 		"uniques": [
 			"Star",
-			"Rare feature",
+			//"Rare feature",
 			"Rough terrain",
 			//"Occurs at temperature between [-1] and [1] and humidity between [0] and [1]",
 			"Has an elevation of [4] for visibility calculations",
@@ -1069,6 +1009,11 @@
 			}
 		]
 	},
+
+	// Moons
+
+	// Rings
+	
 	// Natural Wonders
 	{
 		"name": "Black Hole",
