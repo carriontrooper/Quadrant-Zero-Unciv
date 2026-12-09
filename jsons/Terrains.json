@@ -227,7 +227,7 @@
 		"uniques": [
 			"Rough terrain",
 			//"Vegetation",
-			"Provides a one-time [Production] bonus to the closest city when cut down",
+			"Provides a one-time bonus of [+10 Production] to the closest city when cut down", //expand this per era + with certain techs
 			"[+5] Strength for cities built on this terrain",
 			//"Has an elevation of [2] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
@@ -280,7 +280,7 @@
 		"uniques": [
 			"Rough terrain",
 			"Vegetation",
-			"Provides a one-time [Production] bonus to the closest city when cut down",
+			"Provides a one-time bonus of [+5 Production, +5 Gold] to the closest city when cut down", //expand this per era + with certain techs
 			"[+5] Strength for cities built on this terrain",
 			//"Has an elevation of [2] for visibility calculations",
 			"Blocks line-of-sight from tiles at same elevation",
