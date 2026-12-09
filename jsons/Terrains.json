@@ -982,11 +982,7 @@
 		"unbuildable": true,
 		"defenceBonus": 0.25,
 		"RGB": [222, 192, 142],
-		"occursOn": [
-			"Space",
-			//"Star Gravity Well",
-			"Coast"
-		],
+		
 		"uniques": [
 			"Star",
 			//"Rare feature",
