@@ -46,9 +46,9 @@
 		"name": "Solar Study",
 		"type": "Pantheon",
 		"uniques": [
-			"[+2 Science] from [Common Star] tiles [in cities following this religion]",
+			"[+2 Science] from [Common star] tiles [in cities following this religion]",
 			"[+2 Science] from [Brown Dwarf Star] tiles [in cities following this religion]",
-			"[+5 Science] from [Uncommon Star] tiles [in cities following this religion]"
+			"[+5 Science] from [Uncommon star] tiles [in cities following this religion]"
 		]
 	},
 	{
