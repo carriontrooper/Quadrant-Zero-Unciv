@@ -37,7 +37,7 @@ citadel stations
 			"Cannot be built on [Water] tiles",
 			//"[+1 Food] from [Fresh water] tiles <after discovering [Xeno-Grafting]>", //re-enable these after techs are done
 			//"[+1 Food] from [non-fresh water] tiles <after discovering [Genetics]>",
-			"[+1 Food] <within [1] tiles of a [Common Star]>",
+			"[+1 Food] <within [1] tiles of a [Common star]>",
 			"Pillaging this improvement yields approximately [+3 Food]"
 		],
 		"shortcutKey": "F",
@@ -148,8 +148,8 @@ citadel stations
 			"Cannot be built on [Water] tiles",
 			//"[+1 Food] from [Fresh water] tiles <after discovering [Xeno-Grafting]>", //re-enable these after techs are done
 			//"[+1 Food] from [non-fresh water] tiles <after discovering [Genetics]>",
-			"[+2 Food] <within [1] tiles of a [Common Star]>",
-			"[+1 Food] <within [1] tiles of a [Common Star]>",
+			"[+2 Food] <within [1] tiles of a [Common star]>",
+			"[+1 Food] <within [2] tiles of a [Common star]>",
 			"[+1 Food] <in [Habitable planet] tiles>",
 			"Pillaging this improvement yields approximately [+5 Food]"
 		],
