@@ -4,7 +4,7 @@
 		"name": "Solar Worship",
 		"type": "Pantheon",
 		"uniques": [
-			"[+3 Faith] from [Common Star] tiles [in cities following this religion]"
+			"[+3 Faith] from [Common star] tiles [in cities following this religion]"
 		]
 	},
 	{
@@ -32,14 +32,14 @@
 		"name": "Star-Touched",
 		"type": "Pantheon",
 		"uniques": [
-			"[+2 Culture] from [Common Star] tiles [in cities following this religion]"
+			"[+2 Culture] from [Common star] tiles [in cities following this religion]"
 		]
 	},
 	{
 		"name": "Solar Power",
 		"type": "Pantheon",
 		"uniques": [
-			"[+3 Gold] from [Common Star] tiles [in cities following this religion]"
+			"[+3 Gold] from [Common star] tiles [in cities following this religion]"
 		]
 	},
 	{
