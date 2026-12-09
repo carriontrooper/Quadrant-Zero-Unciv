@@ -390,7 +390,7 @@ citadel stations
 		"terrainsCanBeBuiltOn": [
 			"Land"
 		],
-		"uniques": ["Unpillagable","Unbuildable","Will be replaced by automated workers"],
+		"uniques": ["Unpillagable","Unbuildable"],
 		"civilopediaText": [
 			/*
 			{
